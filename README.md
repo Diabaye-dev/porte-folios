@@ -1,21 +1,34 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Portfolio — Pathé Diabaye
 
-# Run and deploy your AI Studio app
+Portfolio personnel de **Pathé Diabaye**, développeur et concepteur de produits numériques au Sénégal.
 
-This contains everything you need to run your app locally.
+🌐 **Site en ligne : [diabaye-portfolio.vercel.app](https://diabaye-portfolio.vercel.app)**
 
-View your app in AI Studio: https://ai.studio/apps/drive/1iexWx_X5psb4cf5ccLRJTdZpzMeyhZfY
+## Formation
 
-## Run Locally
+- **Master Ingénierie Logicielle** (en cours) — Université Numérique Cheikh Hamidou Kane (UN-CHK)
+- **Licence en Développement Web et Mobile** obtenue en 2024 avec **mention Bien** — UN-CHK
 
-**Prerequisites:**  Node.js
+## Projets
 
+- **RévisIA** — SaaS de révision pour étudiants assisté par IA : un cours en PDF ou en texte devient une fiche, un quiz, des cartes de révision et un résumé audio avec voix IA. Premium 1 000 FCFA/mois via Wave / Orange Money. En ligne : [revisia-iota.vercel.app](https://revisia-iota.vercel.app)
+- **Diabaye Learning** — plateforme d'apprentissage du Master Informatique Logiciel : 8 matières, plus de 30 laboratoires interactifs et 177 questions de tests avec explications. En ligne : [diabaye-learnig.vercel.app](https://diabaye-learnig.vercel.app)
+- **Dakar 2026** — projet UX Design sur l'héritage numérique des Jeux Olympiques de la Jeunesse de Dakar : personas, carte d'empathie, wireframes et maquettes haute fidélité, prototype interactif Figma.
+- **Système expert — délibération des jurys** — système expert à base de règles en Python, fondé sur le décret sénégalais 2012-1114 : 20 règles, chaînage avant et arrière, trace du raisonnement, 5 cas de test validés.
+- **Sama Jardin IA** — concept d'assistant plantes IA adapté au Sénégal : diagnostic par photo, calendrier de semis local, rappels d'arrosage selon la saison sèche et l'hivernage, conseils en audio. Cahier des charges rédigé, prototype à venir.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
-# porte-folios
+## Services
+
+- Site web ou application / SaaS
+- Outil assisté par IA (génération de contenu, voix IA, traitement de PDF)
+- Plateforme d'apprentissage en ligne
+- Design UX/UI et prototype Figma
+
+## Technique
+
+Le site est un **fichier HTML autonome** (`index.html`, styles et scripts intégrés, photo intégrée), déployé sur **Vercel**. Le CV téléchargeable est servi depuis le site en ligne : [cv-pathe-diabaye.pdf](https://diabaye-portfolio.vercel.app/cv-pathe-diabaye.pdf).
+
+## Contact
+
+- E-mail : [pathediabaye436@gmail.com](mailto:pathediabaye436@gmail.com)
+- WhatsApp : [+221 78 605 48 65](https://wa.me/221786054865)
